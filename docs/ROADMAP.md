@@ -434,3 +434,8 @@
 - Перевірено стан: сайт на weksar.com — 110 сторінок, редиректи, 404 у порядку; сервер заявок — 3.2.0, працює; GTM/GA4 на сайті немає; Search Console і GBP не створені. Оновлено `docs/next-steps.md` (таблиця «Де ми зараз»). 01.12 — логотип у JPG (`docs/brand/`).
 - Далі: крок 3 (акаунти Google: Search Console, GA4, GTM, GBP) → крок 4 (sitemap, індексація, перевірка подій) → дані для Політики → крок 5 (Google Ads).
 - Питання до Колі: чи підтверджуєш розширене повідомлення про заявку (3.2.0); `http://weksar.com` і `weksar.com.ua` — чи перекидають на `https://weksar.com`; email, ПІБ/РНОКПП ФОП, строк зберігання заявок.
+
+### 2026-12-02 (старт кроку 3: акаунти)
+- Коля: переадресація weksar.com.ua і http → https — після оплати хостингу й доменів (після 07.12); розширені заявки в Telegram — усе відображається.
+- Почали крок 3: інструкції по акаунтах — у чаті (Google-акаунт, Search Console, GA4, GTM, Google Business Profile, Bing, Google Ads для Keyword Planner). `docs/accounts-setup.md`: GBP — умови виконані (особисті зустрічі).
+- Чекаємо від Колі: `G-…`, `GTM-…`, підтвердження Search Console, статус верифікації GBP, CSV з Keyword Planner.
